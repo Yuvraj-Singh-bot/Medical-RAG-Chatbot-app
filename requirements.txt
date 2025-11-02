@@ -1,0 +1,14 @@
+numpy
+pandas
+notebook
+ipykernel
+sentence-transformers
+langchain
+faiss-cpu        
+ollama             
+requests           
+streamlit
+transformers
+PyPDF2
+python-docx
+tqdm
